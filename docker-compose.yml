@@ -50,16 +50,16 @@ services:
       #- app-backend
 
   # ---------- Monitoring : Grafana ----------
-  grafana:
-    image: grafana/grafana
-    container_name: grafana
-    restart: unless-stopped
-    ports:
-      - "3000:3000"
-    volumes:
-      - grafana-data:/var/lib/grafana
-    depends_on:
-      - prometheus
+ # grafana:
+    #  image: grafana/grafana
+    #container_name: grafana
+    #restart: unless-stopped
+    #ports:
+    #  - "3000:3000"
+    #volumes:
+     # - grafana-data:/var/lib/grafana
+   # depends_on:
+    #  - prometheus
 
 volumes:
   db:
